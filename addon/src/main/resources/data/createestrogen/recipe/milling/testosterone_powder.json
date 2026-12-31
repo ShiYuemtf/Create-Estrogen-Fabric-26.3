@@ -1,0 +1,11 @@
+{
+  "type": "create:milling",
+  "ingredient": "estrogen:testosterone_chunk",
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "estrogen:testosterone_powder",
+      "count": 3
+    }
+  ]
+}

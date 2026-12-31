@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GZG",
+    "G G",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:glass_pane",
+    "Z": "create:zinc_nugget"
+  },
+  "result": {
+    "id": "estrogen:cookie_jar"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "create:sandpaper_polishing",
+  "ingredient": "estrogen:balls",
+  "result": {
+    "id": "estrogen:testosterone_chunk"
+  }
+}

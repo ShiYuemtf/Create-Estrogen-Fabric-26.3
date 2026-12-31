@@ -1,0 +1,12 @@
+{
+  "type": "create:filling",
+  "ingredient": "minecraft:cookie",
+  "fluid_ingredient": {
+    "type": "fluid_stack",
+    "fluid": "estrogen:liquid_estrogen",
+    "amount": 20250
+  },
+  "result": {
+    "id": "estrogen:estrogen_pill"
+  }
+}

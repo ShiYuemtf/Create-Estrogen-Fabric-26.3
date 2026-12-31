@@ -1,0 +1,14 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    "estrogen:testosterone_powder",
+    "minecraft:coal"
+  ],
+  "fluid_results": [
+    {
+      "id": "estrogen:testosterone_mixture",
+      "amount": 40500
+    }
+  ],
+  "heat_requirement": "heated"
+}

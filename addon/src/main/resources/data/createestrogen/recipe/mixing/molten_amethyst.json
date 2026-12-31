@@ -1,0 +1,13 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    "minecraft:amethyst_shard"
+  ],
+  "fluid_results": [
+    {
+      "id": "estrogen:molten_amethyst",
+      "amount": 20250
+    }
+  ],
+  "heat_requirement": "heated"
+}

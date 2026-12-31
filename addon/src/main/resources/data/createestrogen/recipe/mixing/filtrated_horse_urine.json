@@ -1,0 +1,24 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    "create:filter"
+  ],
+  "fluid_results": [
+    {
+      "id": "estrogen:filtrated_horse_urine",
+      "amount": 20250
+    }
+  ],
+  "fluid_ingredients": [
+    {
+      "type": "fluid_stack",
+      "fluid": "estrogen:horse_urine",
+      "amount": 20250
+    }
+  ],
+  "results": [
+    {
+      "id": "createestrogen:used_filter"
+    }
+  ]
+}

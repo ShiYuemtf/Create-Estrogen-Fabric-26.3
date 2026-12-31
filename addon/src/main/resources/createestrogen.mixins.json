@@ -1,0 +1,6 @@
+{
+  "required": true,
+  "package": "dev.mayaqq.createestrogen.mixin",
+  "mixins": ["PackageItemMixin"],
+  "injectors": {"defaultRequire": 1}
+}

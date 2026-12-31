@@ -1,0 +1,12 @@
+{
+  "type": "create:filling",
+  "ingredient": "createestrogen:used_filter",
+  "fluid_ingredient": {
+    "type": "fluid_stack",
+    "fluid": "minecraft:water",
+    "amount": 20250
+  },
+  "result": {
+    "id": "create:filter"
+  }
+}

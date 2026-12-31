@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "estrogen:moth_wool"
+  ],
+  "result": {
+    "id": "estrogen:moth_fuzz",
+    "count": 4
+  }
+}

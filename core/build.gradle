@@ -1,0 +1,27 @@
+plugins { id 'net.fabricmc.fabric-loom' version '1.19.7' }
+version='6.0.13+26.3.port.2'
+processResources {
+    from('../.local/resources/core')
+    doFirst {
+        if (!file('../.local/resources/core/assets/estrogen/textures/item/estrogen_pill.png').isFile())
+            throw new GradleException('Assets missing. Run python build.py from the repository root.')
+    }
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand(version: project.version) }
+}
+repositories { mavenCentral() }
+dependencies {
+ minecraft 'com.mojang:minecraft:26.3'
+ implementation 'net.fabricmc:fabric-loader:0.20.1'
+ implementation 'net.fabricmc.fabric-api:fabric-api:0.167.0+26.3'
+}
+
+tasks.register('offlineCheck', JavaExec) {
+    dependsOn testClasses, jar
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.mayaqq.estrogen.OfflineCheck'
+    workingDir = layout.buildDirectory.get().asFile
+    enableAssertions = true
+}
+test { failOnNoDiscoveredTests = false }
+check.dependsOn offlineCheck

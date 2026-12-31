@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_cauldron_full",
+  "textures": {
+    "content": "estrogen:block/liquid_estrogen/liquid_estrogen_still"
+  }
+}

@@ -1,0 +1,17 @@
+.gradle/
+.local/
+**/build/
+**/libs/
+**/run/
+*.log
+*.jar
+*.zip
+*.png
+*.ogg
+*.class
+__pycache__/
+.venv/
+.idea/
+.vscode/
+*.iml
+.DS_Store

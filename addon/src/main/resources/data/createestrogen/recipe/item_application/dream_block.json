@@ -1,0 +1,10 @@
+{
+  "type": "create:item_application",
+  "target": "minecraft:tinted_glass",
+  "ingredient": "minecraft:ender_pearl",
+  "results": [
+    {
+      "id": "estrogen:dream_block"
+    }
+  ]
+}

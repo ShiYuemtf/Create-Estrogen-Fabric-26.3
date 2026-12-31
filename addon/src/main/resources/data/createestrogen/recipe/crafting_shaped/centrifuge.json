@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CTC",
+    "PMP",
+    "CTC"
+  ],
+  "key": {
+    "C": "#c:plates/copper",
+    "T": "create:fluid_tank",
+    "P": "create:mechanical_pump",
+    "M": "create:precision_mechanism"
+  },
+  "result": {
+    "id": "createestrogen:centrifuge"
+  }
+}

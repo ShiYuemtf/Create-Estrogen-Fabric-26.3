@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "createestrogen",
+  "version": "${version}",
+  "name": "Create: Estrogen (Fabric 26.3 Port)",
+  "description": "Estrogen processing with Create Fly for Fabric 26.3",
+  "icon": "icon.png",
+  "mixins": ["createestrogen.mixins.json"],
+  "entrypoints": {
+    "main": ["dev.mayaqq.createestrogen.CreateEstrogen"],
+    "client": ["dev.mayaqq.createestrogen.CreateEstrogenClient"]
+  },
+  "depends": {"minecraft":"26.3", "java":">=25", "fabricloader":">=0.20.1", "fabric-api":">=0.167.0", "create":">=6.0.9-3", "estrogen":">=6.0.13"}
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "estrogen",
+  "version": "${version}",
+  "name": "Estrogen Core (Fabric 26.3 Port)",
+  "entrypoints": {
+    "main": [
+      "dev.mayaqq.estrogen.Estrogen"
+    ]
+  },
+  "depends": {
+    "minecraft": "26.3",
+    "fabric-api": "*",
+    "fabricloader": ">=0.20.1",
+    "java": ">=25"
+  }
+}

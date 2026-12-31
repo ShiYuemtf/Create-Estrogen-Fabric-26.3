@@ -1,0 +1,13 @@
+{
+  "type": "createestrogen:centrifuging",
+  "ingredients": [
+    {
+      "fluid": "estrogen:filtrated_horse_urine",
+      "amount_per_tick": 81
+    }
+  ],
+  "result": {
+    "fluid": "estrogen:liquid_estrogen",
+    "amount_per_tick": 81
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "create:filling",
+  "ingredient": "estrogen:estrogen_pill",
+  "fluid_ingredient": {
+    "type": "fluid_stack",
+    "fluid": "estrogen:molten_amethyst",
+    "amount": 20250
+  },
+  "result": {
+    "id": "estrogen:crystal_estrogen_pill"
+  }
+}

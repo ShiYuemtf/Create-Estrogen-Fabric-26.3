@@ -1,0 +1,11 @@
+{
+  "type": "create:milling",
+  "ingredient": "minecraft:phantom_membrane",
+  "processing_time": 120,
+  "results": [
+    {
+      "id": "estrogen:moth_fuzz",
+      "count": 2
+    }
+  ]
+}

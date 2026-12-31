@@ -1,0 +1,80 @@
+plugins { id 'net.fabricmc.fabric-loom' version '1.19.7' }
+version='2.0.0+26.3.port.2'
+processResources {
+    from('../.local/resources/addon')
+    doFirst {
+        if (!file('../.local/resources/addon/icon.png').isFile())
+            throw new GradleException('Assets missing. Run python build.py from the repository root.')
+    }
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand(version: project.version) }
+    from('../core/LICENSE') { rename { 'LICENSE-estrogen.txt' } }
+}
+repositories { mavenCentral() }
+dependencies {
+    minecraft 'com.mojang:minecraft:26.3'
+    implementation 'net.fabricmc:fabric-loader:0.20.1'
+    implementation 'net.fabricmc.fabric-api:fabric-api:0.167.0+26.3'
+    implementation files('libs/create-fly-26.3-6.0.9-3.jar')
+    implementation files('../core/build/libs/estrogen-6.0.13+26.3.port.2.jar')
+}
+tasks.register('offlineCheck', JavaExec) {
+    dependsOn testClasses, jar
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.mayaqq.createestrogen.OfflineCheck'
+    workingDir = layout.buildDirectory.get().asFile
+    enableAssertions = true
+    args jar.archiveFile.get().asFile
+}
+test { failOnNoDiscoveredTests = false }
+check.dependsOn offlineCheck
+
+// Mirror the access rules Fabric normally applies when loading Create Fly, only for the offline JVM.
+def accessDir = layout.buildDirectory.dir('offlineAccess')
+tasks.register('offlineAccess') {
+    inputs.file('libs/create-fly-26.3-6.0.9-3.jar')
+    outputs.dir(accessDir)
+    doLast {
+        def tweaks = net.fabricmc.classtweaker.api.ClassTweaker.newInstance()
+        new java.util.zip.ZipFile(file('libs/create-fly-26.3-6.0.9-3.jar')).withCloseable { zip ->
+            net.fabricmc.classtweaker.api.ClassTweakerReader.create(tweaks).read(zip.getInputStream(zip.getEntry('create.classtweaker')).bytes)
+        }
+        def recipeApi = sourceSets.test.runtimeClasspath.files.find { it.name.startsWith('fabric-recipe-api-v1-') && it.name.endsWith('.jar') }
+        new java.util.zip.ZipFile(recipeApi).withCloseable { zip ->
+            net.fabricmc.classtweaker.api.ClassTweakerReader.create(tweaks).read(zip.getInputStream(zip.getEntry('fabric-recipe-api-v1.classtweaker')).bytes)
+        }
+        def save = { name, bytes ->
+            def dst = accessDir.get().file(name.replace('.', '/') + '.class').asFile
+            dst.parentFile.mkdirs()
+            dst.bytes = bytes
+        }
+        def mc = sourceSets.test.runtimeClasspath.files.find { it.name.startsWith('minecraft-merged') && it.name.endsWith('.jar') }
+        if (!mc) throw new GradleException('Missing Minecraft 26.3 classes')
+        new java.util.zip.ZipFile(mc).withCloseable { zip ->
+            tweaks.targets.each { name ->
+                def entry = zip.getEntry(name.replace('.', '/') + '.class')
+                if (entry != null) {
+                    def reader = new org.objectweb.asm.ClassReader(zip.getInputStream(entry))
+                    def writer = new org.objectweb.asm.ClassWriter(reader, 0)
+                    reader.accept(tweaks.createClassVisitor(org.objectweb.asm.Opcodes.ASM9, writer, save as java.util.function.BiConsumer),0)
+                    if (reader.className == 'net/minecraft/world/item/crafting/Ingredient') {
+                        // Apply Fabric's components ingredient decoder for assembly steps in the test JVM.
+                        def node = new org.objectweb.asm.tree.ClassNode()
+                        new org.objectweb.asm.ClassReader(writer.toByteArray()).accept(node, 0)
+                        def init = node.methods.find { it.name == '<clinit>' }.instructions
+                        def ret = init.toArray().find { it.opcode == org.objectweb.asm.Opcodes.RETURN }
+                        def codec = 'Lcom/mojang/serialization/Codec;'
+                        init.insertBefore(ret,new org.objectweb.asm.tree.FieldInsnNode(178,node.name,'CODEC',codec))
+                        init.insertBefore(ret,new org.objectweb.asm.tree.MethodInsnNode(184,'dev/mayaqq/createestrogen/OfflineCheck','ingredients','('+codec+')'+codec,false))
+                        init.insertBefore(ret,new org.objectweb.asm.tree.FieldInsnNode(179,node.name,'CODEC',codec))
+                        writer = new org.objectweb.asm.ClassWriter(org.objectweb.asm.ClassWriter.COMPUTE_MAXS)
+                        node.accept(writer)
+                    }
+                    save(name, writer.toByteArray())
+                }
+            }
+        }
+    }
+}
+offlineCheck.dependsOn offlineAccess
+offlineCheck.classpath = files(accessDir) + sourceSets.test.runtimeClasspath

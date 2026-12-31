@@ -1,0 +1,260 @@
+{
+  "Estrogen": {
+    "commit": "3579885250796dc2cbad82e3c0ea91a6d475ec2f",
+    "files": {
+      "assets/estrogen/textures/item/balls.png": [
+        "core/assets/estrogen/textures/item/balls.png",
+        "8f696a080930fcf6b03e12f7e8288a0fce00df43610c41f3036f88a1fd9c84f4"
+      ],
+      "assets/estrogen/textures/item/colon_three.png": [
+        "core/assets/estrogen/textures/item/colon_three.png",
+        "76d696a01d1ec2f30b2e4cc1d8fed58fa04694c7c0956268a1c2b28fb09545cf"
+      ],
+      "assets/estrogen/textures/item/crystal_estrogen_pill.png": [
+        "core/assets/estrogen/textures/item/crystal_estrogen_pill.png",
+        "fb7bf5680460680c77373921e0e29c534062b8d0061a9837f5f5519d97de8a71"
+      ],
+      "assets/estrogen/textures/item/estrogen_chip_cookie.png": [
+        "core/assets/estrogen/textures/item/estrogen_chip_cookie.png",
+        "b19fafe496479cd5de78f8889d2d4618c4817ba0e5106e7fb94c84e3426fabcb"
+      ],
+      "assets/estrogen/textures/item/estrogen_pill.png": [
+        "core/assets/estrogen/textures/item/estrogen_pill.png",
+        "3b6998a296b1d22e7be4c7a9cf8e5ee498a075588a955883508f2f8d9f5bf449"
+      ],
+      "assets/estrogen/textures/item/moth_fuzz.png": [
+        "core/assets/estrogen/textures/item/moth_fuzz.png",
+        "38c388d5e2d62c92d47042a7800bee12b3dd38af8b933db564a369be5ba97623"
+      ],
+      "assets/estrogen/textures/item/testosterone_chunk.png": [
+        "core/assets/estrogen/textures/item/testosterone_chunk.png",
+        "470bc78f8d9ca4ea40941ed8317cabda9d995b6cb17bc3a287a7597935e34788"
+      ],
+      "assets/estrogen/textures/item/testosterone_powder.png": [
+        "core/assets/estrogen/textures/item/testosterone_powder.png",
+        "4c76d821247ff713e67f6439790aab7eb59f9f537e676d51bd65ce83beceb89b"
+      ],
+      "assets/estrogen/textures/mob_effect/estrogen.png": [
+        "core/assets/estrogen/textures/mob_effect/estrogen.png",
+        "16be81807b592f1cfee7566dff22582afeef12ff67b466c23d659d07468a2d95"
+      ],
+      "assets/estrogen/models/block/cookie_jar/cookie_jar.json": [
+        "addon/assets/estrogen/models/block/cookie_jar.json",
+        "933e99d051df5025466ef2d5c3cf256865255697c0cd92707e8e51c976fb9d3f"
+      ],
+      "assets/estrogen/models/block/dream_block/dormant_dream_block.json": [
+        "addon/assets/estrogen/models/block/dream_block.json",
+        "c14ac34f412147ecdf986b0b28144afb90c7000ad89c82d61ef3105f354d8650"
+      ],
+      "assets/estrogen/models/block/estrogen_pill_block.json": [
+        "addon/assets/estrogen/models/block/estrogen_pill_block.json",
+        "8971c8cff12a17deb3806ad696765f98d6f4bcb0e4f5ea9ad1cb257d2d56555b"
+      ],
+      "assets/estrogen/textures/block/cookie_jar/cookie_jar.png": [
+        "addon/assets/estrogen/textures/block/cookie_jar/cookie_jar.png",
+        "a20fb9f7bd46577034d33f937084559cba914b58c422ae1577de43a8b8f06482"
+      ],
+      "assets/estrogen/textures/block/cookie_jar/cookie_jar_top.png": [
+        "addon/assets/estrogen/textures/block/cookie_jar/cookie_jar_top.png",
+        "8fdcc1bdb219fb80b848597da8333a9e622b0cea559601ae08d55873cb542f21"
+      ],
+      "assets/estrogen/textures/block/dormant_dream_block/dormant_dream_block.png": [
+        "addon/assets/estrogen/textures/block/dormant_dream_block/dormant_dream_block.png",
+        "147fa76b6d22896f23cd481b2e4f33902cba42973b6e5266ea21626a6f30714e"
+      ],
+      "assets/estrogen/textures/block/estrogen_pill_block/bottom.png": [
+        "addon/assets/estrogen/textures/block/estrogen_pill_block/bottom.png",
+        "9839c293fa4252a62e8ee413ee75b9c91a50675a03b62f70428ebc81779c435f"
+      ],
+      "assets/estrogen/textures/block/estrogen_pill_block/east.png": [
+        "addon/assets/estrogen/textures/block/estrogen_pill_block/east.png",
+        "2cfc42938c358f4acf0b75abcce67c61ad6be5af27bf74dba4e107516b4605cc"
+      ],
+      "assets/estrogen/textures/block/estrogen_pill_block/north.png": [
+        "addon/assets/estrogen/textures/block/estrogen_pill_block/north.png",
+        "21d0b49982df071a4c4f276fda5403b8b6c17af2bc16054763692e7155cde96f"
+      ],
+      "assets/estrogen/textures/block/estrogen_pill_block/south.png": [
+        "addon/assets/estrogen/textures/block/estrogen_pill_block/south.png",
+        "3e63fece87f6bcc0a279a77c4b4f5d60ee65c514778e723cc220f471330bc424"
+      ],
+      "assets/estrogen/textures/block/estrogen_pill_block/top.png": [
+        "addon/assets/estrogen/textures/block/estrogen_pill_block/top.png",
+        "bd6eaca868f6c85aab397c0c5caa2dd99a59bf8312a0c7eaf6a38951f9660d68"
+      ],
+      "assets/estrogen/textures/block/estrogen_pill_block/west.png": [
+        "addon/assets/estrogen/textures/block/estrogen_pill_block/west.png",
+        "eaa7016f55423bd4effbeb71578bc162ce969dc5d0d782ebded43706cee2bf9f"
+      ],
+      "assets/estrogen/textures/block/gender_fluid/gender_fluid_flow.png": [
+        "addon/assets/estrogen/textures/block/gender_fluid/gender_fluid_flow.png",
+        "972fc793fef39873474f8980dda61fb343bdc9c225aa449efb4851a4a37fcdaa"
+      ],
+      "assets/estrogen/textures/block/gender_fluid/gender_fluid_flow.png.mcmeta": [
+        "addon/assets/estrogen/textures/block/gender_fluid/gender_fluid_flow.png.mcmeta",
+        "47bcae5b6552f548a706cd2810e6c133cafb479f71d5c8a43bdc80087255c2ac"
+      ],
+      "assets/estrogen/textures/block/gender_fluid/gender_fluid_still.png": [
+        "addon/assets/estrogen/textures/block/gender_fluid/gender_fluid_still.png",
+        "8e55fe79057db6b6f0b1cae3bcc69da1fbc669fc39c23ea6f99becc1f8b3f57c"
+      ],
+      "assets/estrogen/textures/block/gender_fluid/gender_fluid_still.png.mcmeta": [
+        "addon/assets/estrogen/textures/block/gender_fluid/gender_fluid_still.png.mcmeta",
+        "47bcae5b6552f548a706cd2810e6c133cafb479f71d5c8a43bdc80087255c2ac"
+      ],
+      "assets/estrogen/textures/block/liquid_estrogen/liquid_estrogen_flow.png": [
+        "addon/assets/estrogen/textures/block/liquid_estrogen/liquid_estrogen_flow.png",
+        "50462c2033a3b6b3630ac3861e34949ca6226c004bdf9bcdf583f20ee5962a46"
+      ],
+      "assets/estrogen/textures/block/liquid_estrogen/liquid_estrogen_flow.png.mcmeta": [
+        "addon/assets/estrogen/textures/block/liquid_estrogen/liquid_estrogen_flow.png.mcmeta",
+        "af915735740bd046c85e66fc03c47bb31517ef64f1721726151ea5de8cf121e3"
+      ],
+      "assets/estrogen/textures/block/liquid_estrogen/liquid_estrogen_still.png": [
+        "addon/assets/estrogen/textures/block/liquid_estrogen/liquid_estrogen_still.png",
+        "44d3b42155be510480b8b9af3137ab7f685da331e3a0ad12daaa7e8fcac4b0ca"
+      ],
+      "assets/estrogen/textures/block/liquid_estrogen/liquid_estrogen_still.png.mcmeta": [
+        "addon/assets/estrogen/textures/block/liquid_estrogen/liquid_estrogen_still.png.mcmeta",
+        "871839c9b68a797269b2a97fd3bba47ae4774aa2b3b18a8fc44a3c4fb37181bc"
+      ],
+      "assets/estrogen/textures/block/moth_wool.png": [
+        "addon/assets/estrogen/textures/block/moth_wool.png",
+        "bf8e3d7a575dd53faa791b1e84ebcffcd4c507a5a6a909c53b0ccaf6fdade34a"
+      ],
+      "assets/estrogen/textures/block/quilted_moth_wool.png": [
+        "addon/assets/estrogen/textures/block/quilted_moth_wool.png",
+        "098508077d6042d21b95c847ba40abccd263740f399686cbf4cd74a43ca1b316"
+      ],
+      "assets/estrogen/textures/thigh_highs/default/base.png": [
+        "layer:base",
+        "19ee392036749123b881f1538cf93db1bf27cb8c4a8edfa8fb4362e6ec2f5bbd"
+      ],
+      "assets/estrogen/textures/thigh_highs/default/stripes.png": [
+        "layer:stripes",
+        "18d427227d222174303b2fa5758c91bb18f5a2f06db16a638d3ba0e71a3bd0d1"
+      ],
+      "assets/estrogen/textures/entity/moth_elytra.png": [
+        "addon/assets/estrogen/textures/entity/equipment/wings/moth_elytra.png",
+        "1d80e08e8d4a70ac2c937483f1f6d4426d80b674f3a681bb519b875daba3fa03"
+      ],
+      "assets/estrogen/textures/item/estrogen_patch.png": [
+        "addon/assets/estrogen/textures/item/estrogen_patch.png",
+        "f88c7a491f2529b8cd1601952fa84b3e052eb562b7ae1a648d4b7ade0abac545"
+      ],
+      "assets/estrogen/textures/item/filtrated_horse_urine_bucket.png": [
+        "addon/assets/estrogen/textures/item/filtrated_horse_urine_bucket.png",
+        "2da03226ac2ad1739901d79803b73c86716ea24ee711a47bd1e1531863a0c4c3"
+      ],
+      "assets/estrogen/textures/item/gender_change_potion_fem.png": [
+        "addon/assets/estrogen/textures/item/gender_change_potion_fem.png",
+        "ae19c07b00278fe5c495baa3cfe33084c4707f079c79797842e999354552719a"
+      ],
+      "assets/estrogen/textures/item/gender_fluid_bucket.png": [
+        "addon/assets/estrogen/textures/item/gender_fluid_bucket.png",
+        "7c1bd6b4d7b4c8154c8f24fa33de6b9b81a293c19e27d70fa19870a7e0738648"
+      ],
+      "assets/estrogen/textures/item/gender_fluid_bucket.png.mcmeta": [
+        "addon/assets/estrogen/textures/item/gender_fluid_bucket.png.mcmeta",
+        "69bfdf5e6ba0bdeaafc4e6137bd6f04a8fc5437771080c53b52d0e0ca871b318"
+      ],
+      "assets/estrogen/textures/item/horse_urine_bottle.png": [
+        "addon/assets/estrogen/textures/item/horse_urine_bottle.png",
+        "33df092d3b4ca1d414b56421ef47ba7f73ed6834cca95114c8413d219df9e000"
+      ],
+      "assets/estrogen/textures/item/horse_urine_bucket.png": [
+        "addon/assets/estrogen/textures/item/horse_urine_bucket.png",
+        "7c3c883f0af9201899e26af2a52874c85dd244d06737348ccba5613723b6b79f"
+      ],
+      "assets/estrogen/textures/item/liquid_estrogen_bucket.png": [
+        "addon/assets/estrogen/textures/item/liquid_estrogen_bucket.png",
+        "ac8393aadc44ea9dff319aa54ec3e91158ad44a8d963337104ef2decd07d5778"
+      ],
+      "assets/estrogen/textures/item/molten_amethyst_bucket.png": [
+        "addon/assets/estrogen/textures/item/molten_amethyst_bucket.png",
+        "bd585db7edcabaf0c8bfd402f151bb8e1b593740d4a13de3a72437515b2cdae4"
+      ],
+      "assets/estrogen/textures/item/molten_slime_bucket.png": [
+        "addon/assets/estrogen/textures/item/molten_slime_bucket.png",
+        "4bf800f6591b239e375dbb56031dfe986bff65d9b6ed7e4c6c64d4bb0369eab2"
+      ],
+      "assets/estrogen/textures/item/moth_elytra.png": [
+        "addon/assets/estrogen/textures/item/moth_elytra.png",
+        "bcb86b1c48a609d496551186a81cb03f511ec92776878ead996707bf695e63d5"
+      ],
+      "assets/estrogen/textures/item/testosterone_mixture_bucket.png": [
+        "addon/assets/estrogen/textures/item/testosterone_mixture_bucket.png",
+        "af2a66f6792efd697c6255f7c04074a4498f3a7583f27a986e7658a00388c93b"
+      ],
+      "assets/estrogen/textures/item/thigh_highs_whole.png": [
+        "addon/assets/estrogen/textures/item/thigh_highs_whole.png",
+        "c196103d4065a6afce5b6614b40ffd2629846602f04e9b1a5635aba78905a926"
+      ]
+    }
+  },
+  "Create-Estrogen": {
+    "commit": "571fca640a9e81215be4aba8d0d7885e4efc5a1e",
+    "files": {
+      "assets/createestrogen/models/block/centrifuge/block.json": [
+        "addon/assets/createestrogen/models/block/centrifuge/block.json",
+        "46d97500f105569cdc299cd2eba203060fa287a264040745fbb5577edb313c61"
+      ],
+      "assets/createestrogen/models/block/centrifuge/cog.json": [
+        "addon/assets/createestrogen/models/block/centrifuge/cog.json",
+        "b15ea08c260aa4b36c7d98f2c0e9ad8a0d9df8c31102c8212d9d7f4918fe6d57"
+      ],
+      "assets/createestrogen/models/block/centrifuge/item.json": [
+        "addon/assets/createestrogen/models/block/centrifuge/item.json",
+        "f0f701eb367e3531790e4e791b91abcdb2c1bf3f1fce2f8112d2499a4d2a17fa"
+      ],
+      "assets/createestrogen/textures/block/centrifuge/centrifuge.png": [
+        "addon/assets/createestrogen/textures/block/centrifuge/centrifuge.png",
+        "7f505c5ca707a314a196824f6da53f0cadbd9d5664c56b60ec2d4d5003815aba"
+      ],
+      "assets/createestrogen/textures/block/centrifuge/centrifuge_cog.png": [
+        "addon/assets/createestrogen/textures/block/centrifuge/centrifuge_cog.png",
+        "9198a1e278f5299f8b605eca655316cf86f1824b8308e9bdbe80e2fd61d1df7e"
+      ],
+      "assets/createestrogen/textures/block/seat/side_moth.png": [
+        "addon/assets/createestrogen/textures/block/seat/side_moth.png",
+        "1b640375683ab46bd5f85189e980d2a09720a6ee6746811249e5e93def9cd229"
+      ],
+      "assets/createestrogen/textures/block/seat/top_moth.png": [
+        "addon/assets/createestrogen/textures/block/seat/top_moth.png",
+        "79614cd69b5451f1ed3edef89198e8061e5bdac089582481fb4a965ec0752931"
+      ],
+      "assets/createestrogen/textures/item/incomplete_estrogen_patches.png": [
+        "addon/assets/createestrogen/textures/item/incomplete_estrogen_patches.png",
+        "f15a7b7c2746e16ad13a869ed783376c7e9a8265d87d6ea511f0b86ef332b7fb"
+      ],
+      "assets/createestrogen/textures/item/incomplete_uwu.png": [
+        "addon/assets/createestrogen/textures/item/incomplete_uwu.png",
+        "19b9e770dc7378206c339ea086f75bf87ba7bc1da7baa0308ef1b3d360f5246a"
+      ],
+      "assets/createestrogen/textures/item/package/estrogen_cardboard.png": [
+        "addon/assets/createestrogen/textures/item/package/estrogen_cardboard.png",
+        "d0b148addcf70dcc963219c569518b0e3ac7bd476c9e660bc3b87feeb7f37a7f"
+      ],
+      "assets/createestrogen/textures/item/package/estrogen_cardboard_particle.png": [
+        "addon/assets/createestrogen/textures/item/package/estrogen_cardboard_particle.png",
+        "edd90242a966367dd32b3310c30c38c88ea514777285b2a36c76b36e1ee23255"
+      ],
+      "assets/createestrogen/textures/item/used_filter.png": [
+        "addon/assets/createestrogen/textures/item/used_filter.png",
+        "b31da3c0a5d876fb2b0122b0485cf71cb9d16b44a371ccb417db8ad1396a2e5b"
+      ],
+      "assets/createestrogen/textures/models/armor/cardboard_layer_1.png": [
+        "addon/assets/createestrogen/textures/models/armor/cardboard_layer_1.png",
+        "101833e6cf641d4032a81b50af3ec4b3581e914070485d1beb0bfa81c8ddb7dc"
+      ],
+      "assets/createestrogen/textures/models/armor/cardboard_layer_2.png": [
+        "addon/assets/createestrogen/textures/models/armor/cardboard_layer_2.png",
+        "0e189f7102fd2b1802fbcf726b02679cddc13b6d6ff055a7f1daed2bc9df7fa9"
+      ],
+      "icon.png": [
+        "addon/icon.png",
+        "e41f73bbe494fad7712da1759c4f38d22862cf9907ed2f17f7abcbddd25d8cbc"
+      ]
+    }
+  }
+}

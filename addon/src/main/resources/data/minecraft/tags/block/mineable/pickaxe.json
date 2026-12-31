@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "createestrogen:centrifuge",
+    "estrogen:horse_urine_cauldron",
+    "estrogen:filtrated_horse_urine_cauldron",
+    "estrogen:liquid_estrogen_cauldron"
+  ]
+}

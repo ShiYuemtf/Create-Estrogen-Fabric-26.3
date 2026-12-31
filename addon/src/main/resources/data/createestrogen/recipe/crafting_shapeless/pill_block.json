@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "estrogen:estrogen_pill",
+    "estrogen:estrogen_pill",
+    "estrogen:estrogen_pill",
+    "estrogen:estrogen_pill",
+    "estrogen:estrogen_pill",
+    "estrogen:estrogen_pill",
+    "estrogen:estrogen_pill",
+    "estrogen:estrogen_pill",
+    "estrogen:estrogen_pill"
+  ],
+  "result": {
+    "id": "estrogen:estrogen_pill_block",
+    "count": 1
+  }
+}

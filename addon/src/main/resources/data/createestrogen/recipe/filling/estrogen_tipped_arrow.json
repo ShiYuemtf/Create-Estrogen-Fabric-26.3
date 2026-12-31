@@ -1,0 +1,22 @@
+{
+  "type": "create:filling",
+  "ingredient": "minecraft:arrow",
+  "fluid_ingredient": {
+    "type": "fluid_stack",
+    "fluid": "estrogen:liquid_estrogen",
+    "amount": 20250
+  },
+  "result": {
+    "id": "minecraft:tipped_arrow",
+    "components": {
+      "minecraft:potion_contents": {
+        "custom_effects": [
+          {
+            "id": "estrogen:estrogen",
+            "duration": 12000
+          }
+        ]
+      }
+    }
+  }
+}

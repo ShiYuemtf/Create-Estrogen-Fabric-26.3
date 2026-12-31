@@ -1,0 +1,60 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": "minecraft:paper",
+  "transitional_item": {
+    "id": "createestrogen:incomplete_estrogen_patches"
+  },
+  "result": {
+    "id": "estrogen:estrogen_patch",
+    "chance": 0.8
+  },
+  "junks": [
+    {
+      "id": "estrogen:estrogen_pill",
+      "chance": 16
+    },
+    {
+      "id": "minecraft:paper",
+      "chance": 5
+    },
+    {
+      "id": "minecraft:slime_ball",
+      "chance": 5
+    },
+    {
+      "id": "estrogen:horse_urine_bottle",
+      "chance": 4
+    }
+  ],
+  "loops": 5,
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredient": "$ingredient",
+      "fluid_ingredient": {
+        "type": "fluid_stack",
+        "fluid": "estrogen:molten_slime",
+        "amount": 20250
+      },
+      "result": "$result"
+    },
+    {
+      "type": "create:filling",
+      "ingredient": "$ingredient",
+      "fluid_ingredient": {
+        "type": "fluid_stack",
+        "fluid": "estrogen:liquid_estrogen",
+        "amount": 20250
+      },
+      "result": "$result"
+    },
+    {
+      "type": "create:deploying",
+      "target": "$ingredient",
+      "ingredient": "minecraft:paper",
+      "results": [
+        "$result"
+      ]
+    }
+  ]
+}

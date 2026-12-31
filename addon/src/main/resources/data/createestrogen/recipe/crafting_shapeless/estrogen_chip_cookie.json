@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "estrogen:estrogen_pill",
+    "create:wheat_flour",
+    "create:bar_of_chocolate"
+  ],
+  "result": {
+    "id": "estrogen:estrogen_chip_cookie"
+  }
+}

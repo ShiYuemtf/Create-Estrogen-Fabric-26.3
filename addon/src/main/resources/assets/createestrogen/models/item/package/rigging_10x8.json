@@ -1,0 +1,8 @@
+{
+  "parent": "create:item/package/rigging_10x8",
+  "render_type": "cutout",
+  "textures": {
+    "0": "createestrogen:item/package/estrogen_cardboard",
+    "particle": "createestrogen:item/package/estrogen_cardboard_particle"
+  }
+}

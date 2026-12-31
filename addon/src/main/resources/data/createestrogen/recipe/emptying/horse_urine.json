@@ -1,0 +1,11 @@
+{
+  "type": "create:emptying",
+  "ingredient": "estrogen:horse_urine_bottle",
+  "fluid_result": {
+    "id": "estrogen:horse_urine",
+    "amount": 20250
+  },
+  "result": {
+    "id": "minecraft:glass_bottle"
+  }
+}

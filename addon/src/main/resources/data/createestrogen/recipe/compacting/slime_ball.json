@@ -1,0 +1,15 @@
+{
+  "type": "create:compacting",
+  "fluid_ingredients": [
+    {
+      "type": "fluid_stack",
+      "fluid": "estrogen:molten_slime",
+      "amount": 40500
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:slime_ball"
+    }
+  ]
+}

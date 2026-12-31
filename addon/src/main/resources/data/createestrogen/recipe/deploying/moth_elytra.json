@@ -1,0 +1,10 @@
+{
+  "type": "create:deploying",
+  "target": "minecraft:elytra",
+  "ingredient": "estrogen:moth_fuzz",
+  "results": [
+    {
+      "id": "estrogen:moth_elytra"
+    }
+  ]
+}

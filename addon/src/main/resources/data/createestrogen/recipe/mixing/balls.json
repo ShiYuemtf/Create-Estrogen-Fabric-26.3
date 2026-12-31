@@ -1,0 +1,18 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    "minecraft:slime_ball"
+  ],
+  "fluid_results": [
+    {
+      "id": "estrogen:molten_slime",
+      "amount": 20250
+    }
+  ],
+  "results": [
+    {
+      "id": "estrogen:balls"
+    }
+  ],
+  "heat_requirement": "heated"
+}

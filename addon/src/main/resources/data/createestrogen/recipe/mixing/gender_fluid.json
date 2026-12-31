@@ -1,0 +1,30 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    "minecraft:poppy",
+    "minecraft:dandelion",
+    "minecraft:blue_orchid",
+    "minecraft:allium",
+    "minecraft:azure_bluet",
+    "minecraft:red_tulip",
+    "minecraft:orange_tulip"
+  ],
+  "fluid_results": [
+    {
+      "id": "estrogen:gender_fluid",
+      "amount": 40500
+    }
+  ],
+  "fluid_ingredients": [
+    {
+      "type": "fluid_stack",
+      "fluid": "estrogen:liquid_estrogen",
+      "amount": 20250
+    },
+    {
+      "type": "fluid_stack",
+      "fluid": "estrogen:testosterone_mixture",
+      "amount": 20250
+    }
+  ]
+}
