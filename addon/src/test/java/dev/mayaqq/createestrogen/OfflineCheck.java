@@ -53,8 +53,9 @@ public class OfflineCheck {
         var base = new dev.mayaqq.estrogen.Estrogen();
         var init = base.getClass().getDeclaredMethod("registerContent");
         init.setAccessible(true);
-        init.invoke(base);
+        // Exercise the Fabric load order in which moth fuzz is not registered yet.
         CreateEstrogen.content();
+        init.invoke(base);
         CreateEstrogen.tab(CreativeModeTab.builder(CreativeModeTab.Row.TOP, 0));
         // Standalone registry fixtures for recipe inputs. No client or server is launched.
         for (String name : "wheat_flour bar_of_chocolate mechanical_pump fluid_tank precision_mechanism filter zinc_nugget copper_sheet".split(" ")) {
@@ -69,6 +70,9 @@ public class OfflineCheck {
         freeze.invoke(null);
         var lookup = net.minecraft.data.registries.VanillaRegistries.createWorldLookup();
         BuiltInRegistries.DATA_COMPONENT_INITIALIZERS.build(lookup).forEach(c -> c.apply());
+        var wings = BuiltInRegistries.ITEM.getValue(CreateEstrogen.base("moth_elytra")).getDefaultInstance();
+        var fuzz = BuiltInRegistries.ITEM.getValue(CreateEstrogen.base("moth_fuzz")).getDefaultInstance();
+        assert !fuzz.isEmpty() && wings.isValidRepairItem(fuzz) && !wings.isValidRepairItem(ItemStack.EMPTY);
         var tab = BuiltInRegistries.CREATIVE_MODE_TAB.getValue(CreateEstrogen.id("main"));
         tab.buildContents(new CreativeModeTab.ItemDisplayParameters(net.minecraft.world.flag.FeatureFlags.DEFAULT_FLAGS, false, lookup));
         assert tab.shouldDisplay() && tab.getDisplayItems().size() == CreateEstrogen.tabItems.size();

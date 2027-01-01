@@ -281,6 +281,7 @@ public class Probe implements ClientModInitializer {
   var deploy=new ItemApplicationInput(new ItemStack(Items.ELYTRA),fuzz);
   var wings=world.recipeAccess().getRecipeFor(AllRecipeTypes.DEPLOYING,deploy,world).orElseThrow().value().assemble(deploy,world.getRandom()).getFirst();
   require(wings.is(item("estrogen:moth_elytra")) && LivingEntity.canGlideUsing(wings,EquipmentSlot.CHEST),"wings");
+  require(wings.isValidRepairItem(fuzz) && !wings.isValidRepairItem(ItemStack.EMPTY),"moth fuzz repair");
   player.setItemSlot(EquipmentSlot.CHEST,wings);
   player.setItemSlot(EquipmentSlot.LEGS,new ItemStack(item("estrogen:thigh_highs")));
   log("MILL AND DEPLOY WINGS PASS");

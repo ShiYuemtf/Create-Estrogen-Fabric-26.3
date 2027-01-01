@@ -1,13 +1,15 @@
 # Create: Estrogen · Fabric 26.3
 
-[简体中文](#zh) · [English](#en) · [v1.0.1 测试记录 / Test results](docs/v1.0.1.md)
+[简体中文](#zh) · [English](#en) · [v1.0.2 联机测试 / Multiplayer tests](docs/v1.0.2.md) · [v1.0.1 性能 / Performance](docs/v1.0.1.md)
 
 <a id="zh"></a>
 ## 简体中文
 
 这是 [Estrogen](https://github.com/MayaqqDev/Estrogen) 与 [Create: Estrogen](https://github.com/MayaqqDev/Create-Estrogen) 的**非官方核心玩法移植版**，适用于 Minecraft Java 版 26.3。两个模组一起使用，可以搭建机械动力生产线、制作贴片，并使用空中冲刺。
 
-**v1.0.1 以源码形式发布。** GitHub 的源码压缩包不能直接放进 `mods`。上游 Estrogen 保留原画和音乐的权利。构建脚本从两个上游项目的指定提交读取所需素材，校验后在本地生成两个 JAR。仓库不分发原画、音乐、预编译模组或第三方依赖。
+**v1.0.2 以源码形式发布。** GitHub 的源码压缩包不能直接放进 `mods`。上游 Estrogen 保留原画和音乐的权利。构建脚本从两个上游项目的指定提交读取所需素材，校验后在本地生成两个 JAR。仓库不分发原画、音乐、预编译模组或第三方依赖。
+
+**从 v1.0.1 升级：** 停服并退出游戏，在服务端和客户端都将 `createestrogen` 的 `port.2` 换成 `port.3`。保留 `estrogen` 的 `port.2`，两端完整重启。新版在登录时同步配方序列化器编号，并修复了蛾翼修补材料可能变成空气的问题。
 
 ### 构建与安装
 
@@ -24,10 +26,10 @@ python build.py
 
 | 模组 | 实测版本 / 文件来源 |
 | --- | --- |
-| [Fabric API](https://modrinth.com/mod/fabric-api/versions) | `0.167.0+26.3` |
+| [Fabric API](https://modrinth.com/mod/fabric-api/versions) | `0.167.0+26.3` / `0.170.0+26.3` |
 | [Create Fly](https://www.curseforge.com/minecraft/mc-mods/create-fly/files) | 第 2 步下载的 `create-fly-26.3-6.0.9-3.jar` |
 | Estrogen | `core/build/libs/estrogen-6.0.13+26.3.port.2.jar` |
-| Create: Estrogen | `addon/build/libs/createestrogen-2.0.0+26.3.port.2.jar` |
+| Create: Estrogen | `addon/build/libs/createestrogen-2.0.0+26.3.port.3.jar` |
 
 ### 开始游玩
 
@@ -42,7 +44,9 @@ python build.py
 
 This is an **unofficial port of the core gameplay** of [Estrogen](https://github.com/MayaqqDev/Estrogen) and [Create: Estrogen](https://github.com/MayaqqDev/Create-Estrogen) to Minecraft Java Edition 26.3 on Fabric. Together, the two mods let you build a Create processing line, manufacture patches and dash in midair.
 
-**v1.0.1 is a source release.** The GitHub source archive is not a mod. Upstream Estrogen reserves all rights to its original art and music. The build reads the required assets from pinned upstream revisions, verifies their hashes and generates two JARs locally. This repository does not distribute the original artwork, music, compiled mods or third-party dependencies.
+**v1.0.2 is a source release.** The GitHub source archive is not a mod. Upstream Estrogen reserves all rights to its original art and music. The build reads the required assets from pinned upstream revisions, verifies their hashes and generates two JARs locally. This repository does not distribute the original artwork, music, compiled mods or third-party dependencies.
+
+**Upgrading from v1.0.1:** Stop the server and quit the game. Replace `createestrogen` `port.2` with `port.3` on both sides, keep `estrogen` `port.2`, then restart both. This update synchronizes recipe serializer IDs at login and prevents air from becoming the moth elytra repair material.
 
 ### Build and install
 
@@ -59,10 +63,10 @@ python build.py
 
 | Mod | Tested version / file |
 | --- | --- |
-| [Fabric API](https://modrinth.com/mod/fabric-api/versions) | `0.167.0+26.3` |
+| [Fabric API](https://modrinth.com/mod/fabric-api/versions) | `0.167.0+26.3` / `0.170.0+26.3` |
 | [Create Fly](https://www.curseforge.com/minecraft/mc-mods/create-fly/files) | `create-fly-26.3-6.0.9-3.jar` from step 2 |
 | Estrogen | `core/build/libs/estrogen-6.0.13+26.3.port.2.jar` |
-| Create: Estrogen | `addon/build/libs/createestrogen-2.0.0+26.3.port.2.jar` |
+| Create: Estrogen | `addon/build/libs/createestrogen-2.0.0+26.3.port.3.jar` |
 
 ### Getting started
 

@@ -11,6 +11,9 @@ import com.zurrtum.create.infrastructure.fluids.*;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.fabricmc.fabric.api.event.player.UseEntityCallback;
+import net.fabricmc.fabric.api.event.registry.RegistryAttribute;
+import net.fabricmc.fabric.api.event.registry.RegistryAttributeHolder;
+import net.minecraft.core.HolderSet;
 import net.minecraft.core.Registry;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.*;
@@ -26,6 +29,7 @@ import net.minecraft.world.item.*;
 import net.minecraft.world.item.component.Consumables;
 import net.minecraft.world.item.component.ItemAttributeModifiers;
 import net.minecraft.world.item.component.ItemContainerContents;
+import net.minecraft.world.item.enchantment.Repairable;
 import net.minecraft.world.item.equipment.Equippable;
 import net.minecraft.world.item.equipment.EquipmentAssets;
 import net.minecraft.world.level.block.*;
@@ -113,10 +117,13 @@ public final class CreateEstrogen implements ModInitializer {
             .attributes(ItemAttributeModifiers.builder().add(Attributes.FALL_DAMAGE_MULTIPLIER,
                 new AttributeModifier(base("thigh_highs"), -1, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL),
                 EquipmentSlotGroup.LEGS).build())));
+        // The add-on may initialize before the core mod registers moth fuzz.
+        var fuzz = ResourceKey.create(Registries.ITEM, base("moth_fuzz"));
         item(base("moth_elytra"), p -> new Item(p.durability(432)
             .component(DataComponents.EQUIPPABLE, wearable(EquipmentSlot.CHEST, "moth_elytra"))
             .component(DataComponents.GLIDER, Unit.INSTANCE)
-            .repairable(BuiltInRegistries.ITEM.getValue(base("moth_fuzz")))));
+            .delayedComponent(DataComponents.REPAIRABLE,
+                lookup -> new Repairable(HolderSet.direct(lookup.getOrThrow(fuzz))))));
         item(base("gender_change_potion"), p -> new ChangePotion(p.stacksTo(1)
             .component(DataComponents.CONSUMABLE, Consumables.defaultDrink().consumeSeconds(2).build())
             .usingConvertsTo(Items.GLASS_BOTTLE)));
@@ -134,6 +141,8 @@ public final class CreateEstrogen implements ModInitializer {
             .displayItems((params, output) -> tabItems.forEach(output::accept)).build());
     }
     @Override public void onInitialize() {
+        // Nested Create assembly steps use numeric serializer IDs over the wire.
+        RegistryAttributeHolder.get(Registries.RECIPE_SERIALIZER).addAttribute(RegistryAttribute.SYNCED);
         content();
         CentrifugingRecipe.registerCache();
         ProcessingCauldron.register();
